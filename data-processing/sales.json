@@ -1,0 +1,82 @@
+[
+	{
+		"id": 1,
+		"product": "Laptop",
+		"category": "Electronics",
+		"price": 1200,
+		"quantity": 2,
+		"region": "North"
+	},
+	{
+		"id": 2,
+		"product": "Mouse",
+		"category": "Electronics",
+		"price": 25,
+		"quantity": 10,
+		"region": "South"
+	},
+	{
+		"id": 3,
+		"product": "Desk",
+		"category": "Furniture",
+		"price": 350,
+		"quantity": 3,
+		"region": "North"
+	},
+	{
+		"id": 4,
+		"product": "Keyboard",
+		"category": "Electronics",
+		"price": 75,
+		"quantity": 5,
+		"region": "West"
+	},
+	{
+		"id": 5,
+		"product": "Chair",
+		"category": "Furniture",
+		"price": 150,
+		"quantity": 4,
+		"region": "South"
+	},
+	{
+		"id": 6,
+		"product": "Monitor",
+		"category": "Electronics",
+		"price": 300,
+		"quantity": 2,
+		"region": "North"
+	},
+	{
+		"id": 7,
+		"product": "Bookshelf",
+		"category": "Furniture",
+		"price": 200,
+		"quantity": 2,
+		"region": "West"
+	},
+	{
+		"id": 8,
+		"product": "Headphones",
+		"category": "Electronics",
+		"price": 100,
+		"quantity": 6,
+		"region": "South"
+	},
+	{
+		"id": 9,
+		"product": "Table",
+		"category": "Furniture",
+		"price": 500,
+		"quantity": 1,
+		"region": "North"
+	},
+	{
+		"id": 10,
+		"product": "Webcam",
+		"category": "Electronics",
+		"price": 80,
+		"quantity": 3,
+		"region": "West"
+	}
+]
